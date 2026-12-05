@@ -1,1 +1,1 @@
-// auto-maintained: 2026-10-10.5 build: 1791644107
+// auto-maintained: 2026-12-05.5 build: 1796492217
