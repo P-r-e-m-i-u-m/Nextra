@@ -1,1 +1,1 @@
-// auto-maintained: 2026-11-28.2 build: 1795886141
+// auto-maintained: 2026-12-05.2 build: 1796492217
