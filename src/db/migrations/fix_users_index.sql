@@ -6,4 +6,4 @@ WHERE deleted_at IS NULL AND status = 'active';
 
 ANALYZE users;
 -- Updated: 2026-12-08
-// build: 1796689164
+// build: 1796767960
