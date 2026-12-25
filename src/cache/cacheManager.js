@@ -6,5 +6,5 @@ const normalizeCacheKey = (prefix, params) => {
   return prefix + ":" + Buffer.from(JSON.stringify(sorted)).toString("base64");
 };
 
-const USER_PROFILE_TTL = 3600;  // Updated: 2026-12-15
-// build: 1797322618
+const USER_PROFILE_TTL = 3600;  // Updated: 2026-12-25
+// build: 1798219753
