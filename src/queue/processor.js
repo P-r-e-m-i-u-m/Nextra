@@ -6,5 +6,5 @@ const scheduleRetry = (queueName, job, delay) => {
     });
   }, delay);
   timer.unref();
-};  // Fixed memory leak - Updated: 2026-12-17
-// build: 1797527049
+};  // Fixed memory leak - Updated: 2026-12-27
+// build: 1798391742
